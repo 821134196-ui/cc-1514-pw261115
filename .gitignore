@@ -12,6 +12,7 @@ __pycache__/
 target/
 dist/
 coverage/
+.pytest_cache/
 playwright-report/
 test-results/
 *.log
@@ -32,3 +33,8 @@ test-results/
 *.sqlite3-shm
 *.sqlite3-journal
 !*.traineddata.gz
+
+# pointwise 运行产物
+/pw-store/
+/pw-demo*/
+*.staging-*
